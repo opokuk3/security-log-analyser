@@ -26,3 +26,24 @@ Security Log Analyser is a Python-based command-line tool for parsing Linux auth
 
 ```bash
 python analyser.py sample_auth.log
+
+Optional: export findings to JSON:
+
+python analyser.py sample_auth.log --json-out report.json
+Example Detection Use Cases
+brute-force login attempts against a single account
+password spraying across multiple usernames
+successful login after repeated failures
+privilege escalation through sudo usage
+Learning Outcomes
+
+This project demonstrates:
+
+security-focused log parsing
+detection logic design
+event classification
+suspicious activity reporting
+Python development for blue-team style workflows
+Disclaimer
+
+This project was created for educational purposes. Sample logs are used for controlled security analysis and demonstration
